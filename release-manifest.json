@@ -1,0 +1,68 @@
+{
+  "project": "JianghuIdle",
+  "displayName": "江湖挂机录",
+  "channel": "web-preview",
+  "publishReady": false,
+  "sourceRepo": "sumo91/jianghuidle",
+  "sourceCommit": "0f3d71affcde0d52a58fbbb1f858293f5680f2d8",
+  "dirtyWorkingTree": true,
+  "dirtyWorkingTreeNote": "Built from local working tree containing the uncommitted Unified 3x Pixel Pipeline & 5-Map Atmosphere Fusion overhaul (ADR 0004) and Web export preset asset filter.",
+  "godotVersion": "4.7.2.stable.official.ed1daf0bf",
+  "exportPreset": "Web (single-threaded, WebGL 2.0 Compatibility)",
+  "builtAtUtc": "2026-12-09T08:44:32Z",
+  "verifiedScope": [
+    "gdeck verify --profile integrated (check, 26/26 unit tests, boot-smoke, jianghu-core-loop)",
+    "tools/check_pixel_captures.gd (9/9 captures 720x1280, 0 nonuniform 3x3 blocks)",
+    "Isolated local headless Microsoft Edge WebGL 2.0 smoke test (boot, sect selection, Linjiang City lighting/moat shader/HUD render, IndexedDB save)"
+  ],
+  "knownNotes": [
+    "Dev-only autoload FlightDeckProbe is excluded from Web .pck per export hygiene; Godot logs a benign non-fatal missing-autoload message on startup.",
+    "Mobile touch browsers (iOS Safari / Android Chrome) and long-session browser gameplay were not verified in this build."
+  ],
+  "files": {
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "README.md": {
+      "bytes": 361,
+      "sha256": "7668613e8e84e4df68d1ca8dc8e7afdd9babcbb488f307b403b968334b934175"
+    },
+    "index.apple-touch-icon.png": {
+      "bytes": 6263,
+      "sha256": "a3e7b5a7bfff9dd8384801d744dcd6ab934bf28ef52791545fd4c2cb0ebe228d"
+    },
+    "index.audio.position.worklet.js": {
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    "index.audio.worklet.js": {
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    "index.html": {
+      "bytes": 5446,
+      "sha256": "ae1d518eff7ee20f88dbc6973b5192c5b5648a6a5896d77068f2f4d4b3bdf9b8"
+    },
+    "index.icon.png": {
+      "bytes": 2293,
+      "sha256": "323d98f8e7930d719438a0ca7482b541d3524abb03eb44b8da6f05b9f968da42"
+    },
+    "index.js": {
+      "bytes": 279815,
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+    },
+    "index.pck": {
+      "bytes": 4036264,
+      "sha256": "0a191ab8e4b451f0690611e4bc07c5c89619a1572aeedb2a4b2cf422887776b6"
+    },
+    "index.png": {
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    "index.wasm": {
+      "bytes": 39514754,
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    }
+  }
+}
