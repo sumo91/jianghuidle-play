@@ -6,18 +6,19 @@
   "sourceRepo": "sumo91/jianghuidle",
   "sourceCommit": "0f3d71affcde0d52a58fbbb1f858293f5680f2d8",
   "dirtyWorkingTree": true,
-  "dirtyWorkingTreeNote": "Built from local working tree containing the uncommitted Unified 3x Pixel Pipeline & 5-Map Atmosphere Fusion overhaul (ADR 0004) and Web export preset asset filter.",
+  "dirtyWorkingTreeNote": "Built from local working tree containing the Unified 3x Pixel Pipeline & 5-Map Atmosphere Fusion overhaul (ADR 0004) plus adaptive full-bleed portrait pixel viewport and responsive HUD/map layout.",
   "godotVersion": "4.7.2.stable.official.ed1daf0bf",
   "exportPreset": "Web (single-threaded, WebGL 2.0 Compatibility)",
-  "builtAtUtc": "2026-12-09T08:44:32Z",
+  "builtAtUtc": "2026-12-09T09:10:32Z",
   "verifiedScope": [
-    "gdeck verify --profile integrated (check, 26/26 unit tests, boot-smoke, jianghu-core-loop)",
+    "gdeck verify --profile integrated (check, 27/27 unit tests / 1637 assertions, boot-smoke, jianghu-core-loop)",
+    "pixel_input scenario (36/36 checks true under Metal Mobile and OpenGL Compatibility across 720x1280, 640x960, 540x1170, 1440x900)",
     "tools/check_pixel_captures.gd (9/9 captures 720x1280, 0 nonuniform 3x3 blocks)",
-    "Isolated local headless Microsoft Edge WebGL 2.0 smoke test (boot, sect selection, Linjiang City lighting/moat shader/HUD render, IndexedDB save)"
+    "Isolated local headless Microsoft Edge WebGL 2.0 smoke test across iPhone Safari (393x652 @3x), iPhone Fullscreen (393x852 @3x), and Desktop (1280x800 @1x)"
   ],
   "knownNotes": [
     "Dev-only autoload FlightDeckProbe is excluded from Web .pck per export hygiene; Godot logs a benign non-fatal missing-autoload message on startup.",
-    "Mobile touch browsers (iOS Safari / Android Chrome) and long-session browser gameplay were not verified in this build."
+    "Physical iOS Safari / Android Chrome touch devices and long-session browser gameplay were not directly executed by automation."
   ],
   "files": {
     ".nojekyll": {
@@ -41,8 +42,8 @@
       "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
     },
     "index.html": {
-      "bytes": 5446,
-      "sha256": "ae1d518eff7ee20f88dbc6973b5192c5b5648a6a5896d77068f2f4d4b3bdf9b8"
+      "bytes": 5570,
+      "sha256": "769230e3505855ed8858da9ec8460fbf95a1f4a2e0d2591f39928fee7f8ef0d6"
     },
     "index.icon.png": {
       "bytes": 2293,
@@ -53,8 +54,8 @@
       "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
     },
     "index.pck": {
-      "bytes": 4036264,
-      "sha256": "0a191ab8e4b451f0690611e4bc07c5c89619a1572aeedb2a4b2cf422887776b6"
+      "bytes": 4039144,
+      "sha256": "1256add116c6b0f0f9adf2d51ea80fe14cb1852ae7c74e710a14c74e39f568d0"
     },
     "index.png": {
       "bytes": 21443,
