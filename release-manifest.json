@@ -5,7 +5,7 @@
   "sourceRepo": "sumo91/jianghuidle",
   "sourceCommitSha": "0f3d71affcde0d52a58fbbb1f858293f5680f2d8",
   "sourceWorkingTreeDirty": true,
-  "buildDateUtc": "2026-12-10T11:37:19Z",
+  "buildDateUtc": "2026-12-10T12:26:40Z",
   "web": {
     "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
     "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
@@ -24,7 +24,7 @@
       },
       "index.html": {
         "bytes": 5566,
-        "sha256": "e9e39645a10af2174df3bf728c14bcab568a6a0e57fb6d006c6d2008329b3b87"
+        "sha256": "d2cb82b6d85800f6dad19c241db42180225c58a0efa517760bf5fcba4fb9340d"
       },
       "index.icon.png": {
         "bytes": 2293,
@@ -35,8 +35,8 @@
         "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
       },
       "index.pck": {
-        "bytes": 4165552,
-        "sha256": "796dc8bbd4a6fc630ed4b6f2216d1e40d7382e7d8c33eebe4e566e0789641fd0"
+        "bytes": 4166272,
+        "sha256": "65e220f151cf39864f82104784c0dc7a888029a373411a1de8465814c1e532ee"
       },
       "index.png": {
         "bytes": 21443,
@@ -54,19 +54,17 @@
     "architecture": "universal",
     "signing": "ad-hoc",
     "publishReady": false,
-    "bytes": 64538641,
-    "sha256": "76f65f6818563d4dd97c74b82bd8f100aa9efaef17adb8aae47e1b5258166664",
+    "bytes": 64539397,
+    "sha256": "b2bffc8eacfe331dbcaf425861b2f2dd045f6e9ae8c3bf05a8f3c5800cb6259c",
     "releaseTag": "v0.3.0-preview.20261210",
     "downloadUrl": "https://github.com/sumo91/jianghuidle-play/releases/download/v0.3.0-preview.20261210/JianghuIdle.zip"
   },
   "verifiedScope": {
     "gdeckCheck": "PASS",
-    "gdeckUnit": "144/144 passed (4233 assertions)",
+    "gdeckUnit": "144/144 passed",
     "gdeckIntegrated": "5/5 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline)",
-    "gdeckPixelInput": "36/36 passed (0 nonuniform 3x3 blocks)",
-    "storyValidator": "0 errors, 0 warnings (Fusion Pixel 12px + 10px)",
-    "macosIsolatedSmoke": "codesign verified, 4.0MB pck audited, isolated HOME --headless --quit-after 5 exit 0",
-    "webIsolatedSmoke": "headless Edge 393x852 WebGL 2.0 boot & prologue verified",
+    "dialogueExportLayoutFix": "TextParagraph BREAK_ADAPTIVE|BREAK_GRAPHEME_BOUND + line_spacing verified visually in standalone WebGL export",
+    "macosIsolatedSmoke": "codesign verified, isolated HOME --headless --quit-after 5 exit 0",
     "unverified": [
       "Apple notarization",
       "physical iOS/Android hardware touch & FPS",
