@@ -1,69 +1,76 @@
 {
-  "project": "JianghuIdle",
-  "displayName": "江湖挂机录",
-  "channel": "web-preview",
-  "publishReady": false,
+  "game": "JianghuIdle (江湖挂机录)",
+  "version": "v0.3.0-preview.20261210",
+  "godotVersion": "4.7.2.stable",
   "sourceRepo": "sumo91/jianghuidle",
-  "sourceCommit": "0f3d71affcde0d52a58fbbb1f858293f5680f2d8",
-  "dirtyWorkingTree": true,
-  "dirtyWorkingTreeNote": "Built from local working tree containing the Unified 3x Pixel Pipeline & 5-Map Atmosphere Fusion overhaul (ADR 0004) plus adaptive full-bleed portrait pixel viewport and responsive HUD/map layout.",
-  "godotVersion": "4.7.2.stable.official.ed1daf0bf",
-  "exportPreset": "Web (single-threaded, WebGL 2.0 Compatibility)",
-  "builtAtUtc": "2026-12-09T09:10:32Z",
-  "verifiedScope": [
-    "gdeck verify --profile integrated (check, 27/27 unit tests / 1637 assertions, boot-smoke, jianghu-core-loop)",
-    "pixel_input scenario (36/36 checks true under Metal Mobile and OpenGL Compatibility across 720x1280, 640x960, 540x1170, 1440x900)",
-    "tools/check_pixel_captures.gd (9/9 captures 720x1280, 0 nonuniform 3x3 blocks)",
-    "Isolated local headless Microsoft Edge WebGL 2.0 smoke test across iPhone Safari (393x652 @3x), iPhone Fullscreen (393x852 @3x), and Desktop (1280x800 @1x)"
-  ],
-  "knownNotes": [
-    "Dev-only autoload FlightDeckProbe is excluded from Web .pck per export hygiene; Godot logs a benign non-fatal missing-autoload message on startup.",
-    "Physical iOS Safari / Android Chrome touch devices and long-session browser gameplay were not directly executed by automation."
-  ],
-  "files": {
-    ".nojekyll": {
-      "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    "README.md": {
-      "bytes": 361,
-      "sha256": "7668613e8e84e4df68d1ca8dc8e7afdd9babcbb488f307b403b968334b934175"
-    },
-    "index.apple-touch-icon.png": {
-      "bytes": 6263,
-      "sha256": "a3e7b5a7bfff9dd8384801d744dcd6ab934bf28ef52791545fd4c2cb0ebe228d"
-    },
-    "index.audio.position.worklet.js": {
-      "bytes": 2973,
-      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
-    },
-    "index.audio.worklet.js": {
-      "bytes": 7298,
-      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
-    },
-    "index.html": {
-      "bytes": 5570,
-      "sha256": "769230e3505855ed8858da9ec8460fbf95a1f4a2e0d2591f39928fee7f8ef0d6"
-    },
-    "index.icon.png": {
-      "bytes": 2293,
-      "sha256": "323d98f8e7930d719438a0ca7482b541d3524abb03eb44b8da6f05b9f968da42"
-    },
-    "index.js": {
-      "bytes": 279815,
-      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
-    },
-    "index.pck": {
-      "bytes": 4039144,
-      "sha256": "1256add116c6b0f0f9adf2d51ea80fe14cb1852ae7c74e710a14c74e39f568d0"
-    },
-    "index.png": {
-      "bytes": 21443,
-      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
-    },
-    "index.wasm": {
-      "bytes": 39514754,
-      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+  "sourceCommitSha": "0f3d71affcde0d52a58fbbb1f858293f5680f2d8",
+  "sourceWorkingTreeDirty": true,
+  "buildDateUtc": "2026-12-10T11:37:19Z",
+  "web": {
+    "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
+    "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
+    "files": {
+      "index.apple-touch-icon.png": {
+        "bytes": 6263,
+        "sha256": "a3e7b5a7bfff9dd8384801d744dcd6ab934bf28ef52791545fd4c2cb0ebe228d"
+      },
+      "index.audio.position.worklet.js": {
+        "bytes": 2973,
+        "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+      },
+      "index.audio.worklet.js": {
+        "bytes": 7298,
+        "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+      },
+      "index.html": {
+        "bytes": 5566,
+        "sha256": "e9e39645a10af2174df3bf728c14bcab568a6a0e57fb6d006c6d2008329b3b87"
+      },
+      "index.icon.png": {
+        "bytes": 2293,
+        "sha256": "323d98f8e7930d719438a0ca7482b541d3524abb03eb44b8da6f05b9f968da42"
+      },
+      "index.js": {
+        "bytes": 279815,
+        "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+      },
+      "index.pck": {
+        "bytes": 4165552,
+        "sha256": "796dc8bbd4a6fc630ed4b6f2216d1e40d7382e7d8c33eebe4e566e0789641fd0"
+      },
+      "index.png": {
+        "bytes": 21443,
+        "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+      },
+      "index.wasm": {
+        "bytes": 39514754,
+        "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+      }
     }
+  },
+  "macos": {
+    "filename": "JianghuIdle.zip",
+    "bundleName": "JianghuIdle.app",
+    "architecture": "universal",
+    "signing": "ad-hoc",
+    "publishReady": false,
+    "bytes": 64538641,
+    "sha256": "76f65f6818563d4dd97c74b82bd8f100aa9efaef17adb8aae47e1b5258166664",
+    "releaseTag": "v0.3.0-preview.20261210",
+    "downloadUrl": "https://github.com/sumo91/jianghuidle-play/releases/download/v0.3.0-preview.20261210/JianghuIdle.zip"
+  },
+  "verifiedScope": {
+    "gdeckCheck": "PASS",
+    "gdeckUnit": "144/144 passed (4233 assertions)",
+    "gdeckIntegrated": "5/5 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline)",
+    "gdeckPixelInput": "36/36 passed (0 nonuniform 3x3 blocks)",
+    "storyValidator": "0 errors, 0 warnings (Fusion Pixel 12px + 10px)",
+    "macosIsolatedSmoke": "codesign verified, 4.0MB pck audited, isolated HOME --headless --quit-after 5 exit 0",
+    "webIsolatedSmoke": "headless Edge 393x852 WebGL 2.0 boot & prologue verified",
+    "unverified": [
+      "Apple notarization",
+      "physical iOS/Android hardware touch & FPS",
+      "performance benchmarks"
+    ]
   }
 }
