@@ -5,7 +5,7 @@
   "sourceRepo": "sumo91/jianghuidle",
   "sourceCommitSha": "0f3d71affcde0d52a58fbbb1f858293f5680f2d8",
   "sourceWorkingTreeDirty": true,
-  "buildDateUtc": "2026-12-10T12:47:36Z",
+  "buildDateUtc": "2026-12-10T17:32:38Z",
   "web": {
     "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
     "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
@@ -24,7 +24,7 @@
       },
       "index.html": {
         "bytes": 5566,
-        "sha256": "cb6e9c4544100385b1bd783fedc093e8dece4e06a259d3a72971d96905ecd810"
+        "sha256": "5fbd45364739b95e301e04463a8a20b2082f7ba9d1c1aa2257f4e233a8a981be"
       },
       "index.icon.png": {
         "bytes": 2293,
@@ -35,8 +35,8 @@
         "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
       },
       "index.pck": {
-        "bytes": 4197908,
-        "sha256": "da417d21af920d24aa6fdbd9444c6dab506c7cb65b3fb58424ffb6b030440167"
+        "bytes": 4202644,
+        "sha256": "6591a24f4d1f088c6d95ff35b6ba02ff79712416865e0ff745d0170f60935d61"
       },
       "index.png": {
         "bytes": 21443,
@@ -61,13 +61,14 @@
   },
   "verifiedScope": {
     "gdeckCheck": "PASS",
-    "gdeckUnit": "161/161 passed (4,962 assertions)",
+    "gdeckUnit": "169/169 passed (10,684 assertions)",
     "gdeckIntegrated": "5/5 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline)",
     "gdeckPixelInput": "36/36 checks passed, 0 nonuniform 3x3 blocks",
     "storyEditorTests": "PASS (node tools/story_editor/test.mjs)",
     "combatFeelUpgrades": [
       "Two-way pixel combat animations & VFX (21 pose sprites, lunge/recoil/walk-hop, hit-flash shader, 7 VFX types, colored floating numbers)",
-      "Combat loot drop & pickup feedback (parabolic drop arcs, pickup delay, magnetic collection flight with rarity trails, rarity light pillars & 10px name pills, pickup burst & colored summary text)"
+      "Combat loot drop & pickup feedback (parabolic drop arcs, pickup delay, magnetic collection flight with rarity trails, rarity light pillars & 10px name pills, pickup burst & colored summary text)",
+      "Combat spacing & actor separation (melee/boss engagement ranges, clamped approach steps, body-aware dash landings, 4-pass obstacle-safe enemy separation & wall flanking)"
     ],
     "macosIsolatedSmoke": "codesign --verify --deep --strict passed, isolated HOME --headless --quit-after 5 exit 0",
     "unverified": [
