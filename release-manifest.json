@@ -3,9 +3,9 @@
   "version": "v0.3.0-preview.20261210",
   "godotVersion": "4.7.2.stable",
   "sourceRepo": "sumo91/jianghuidle",
-  "sourceCommitSha": "d942a87051e269390e3c59133f0d1819f53e760d",
+  "sourceCommitSha": "f2ae7ae6f2fe7db10c00c25b09ba463f8686c782",
   "sourceWorkingTreeDirty": false,
-  "buildDateUtc": "2026-12-11T03:26:59Z",
+  "buildDateUtc": "2026-12-11T05:41:31Z",
   "web": {
     "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
     "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
@@ -24,7 +24,7 @@
       },
       "index.html": {
         "bytes": 5567,
-        "sha256": "ffdf72d3214a6b05512df6742a6475ea12f1e9f1b6ffab5469c7d7bd3e2cc4d3"
+        "sha256": "3eec6304d22cbdb2cd2cdf9f88221f4448f251bb2dc256954a6d46bb994e229d"
       },
       "index.icon.png": {
         "bytes": 2293,
@@ -35,8 +35,8 @@
         "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
       },
       "index.pck": {
-        "bytes": 11785004,
-        "sha256": "dc3783daa6f22300cb03588325043701703bbd956f565485f507bad5fd5f7f51"
+        "bytes": 11808584,
+        "sha256": "ef1b9bca6f341e53271f82c65258e50e2c331ac3863f658517c3465b9b3dfa3c"
       },
       "index.png": {
         "bytes": 21443,
@@ -61,7 +61,7 @@
   },
   "verifiedScope": {
     "gdeckCheck": "PASS",
-    "gdeckUnit": "174/174 passed",
+    "gdeckUnit": "176/176 passed (11,439 assertions)",
     "gdeckIntegrated": "5/5 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline)",
     "gdeckPixelInput": "4 resolutions passed (720x1280, 640x960, 540x1170, 1440x900), 0 nonuniform world 3x3 blocks",
     "storyEditorTests": "PASS (node tools/story_editor/test.mjs)",
@@ -75,7 +75,7 @@
     "uiAndCombatUpgrades": [
       "Native high-DPI NotoSansSC UI overlay (dynamic oversampling) over pure 240x426 pixel world (ADR 0006)",
       "Calm context-aware progressive HUD (22px floating city dock, learned-only skill chips, strategy-gated badges, centered boss seal, auto-fading log whisper)",
-      "Two-way pixel combat animations & VFX, loot drop & magnetic pickup feedback, combat spacing & 4-pass obstacle-safe actor separation"
+      "Distinct 4-sect silhouettes, 5 hero poses, humanoid/boss walk strides, 14 bespoke skill VFX, 3-phase strike curves, hit-stop, pixel-aligned camera shake, and dynamic impact lighting"
     ]
   }
 }
