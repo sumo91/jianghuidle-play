@@ -3,9 +3,9 @@
   "version": "v0.3.0-preview.20261210",
   "godotVersion": "4.7.2.stable",
   "sourceRepo": "sumo91/jianghuidle",
-  "sourceCommitSha": "0f3d71affcde0d52a58fbbb1f858293f5680f2d8",
-  "sourceWorkingTreeDirty": true,
-  "buildDateUtc": "2026-12-10T17:32:38Z",
+  "sourceCommitSha": "d942a87051e269390e3c59133f0d1819f53e760d",
+  "sourceWorkingTreeDirty": false,
+  "buildDateUtc": "2026-12-11T03:26:59Z",
   "web": {
     "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
     "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
@@ -23,8 +23,8 @@
         "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
       },
       "index.html": {
-        "bytes": 5566,
-        "sha256": "5fbd45364739b95e301e04463a8a20b2082f7ba9d1c1aa2257f4e233a8a981be"
+        "bytes": 5567,
+        "sha256": "ffdf72d3214a6b05512df6742a6475ea12f1e9f1b6ffab5469c7d7bd3e2cc4d3"
       },
       "index.icon.png": {
         "bytes": 2293,
@@ -35,8 +35,8 @@
         "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
       },
       "index.pck": {
-        "bytes": 4202644,
-        "sha256": "6591a24f4d1f088c6d95ff35b6ba02ff79712416865e0ff745d0170f60935d61"
+        "bytes": 11785004,
+        "sha256": "dc3783daa6f22300cb03588325043701703bbd956f565485f507bad5fd5f7f51"
       },
       "index.png": {
         "bytes": 21443,
@@ -61,21 +61,21 @@
   },
   "verifiedScope": {
     "gdeckCheck": "PASS",
-    "gdeckUnit": "169/169 passed (10,684 assertions)",
+    "gdeckUnit": "174/174 passed",
     "gdeckIntegrated": "5/5 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline)",
-    "gdeckPixelInput": "36/36 checks passed, 0 nonuniform 3x3 blocks",
+    "gdeckPixelInput": "4 resolutions passed (720x1280, 640x960, 540x1170, 1440x900), 0 nonuniform world 3x3 blocks",
     "storyEditorTests": "PASS (node tools/story_editor/test.mjs)",
-    "combatFeelUpgrades": [
-      "Two-way pixel combat animations & VFX (21 pose sprites, lunge/recoil/walk-hop, hit-flash shader, 7 VFX types, colored floating numbers)",
-      "Combat loot drop & pickup feedback (parabolic drop arcs, pickup delay, magnetic collection flight with rarity trails, rarity light pillars & 10px name pills, pickup burst & colored summary text)",
-      "Combat spacing & actor separation (melee/boss engagement ranges, clamped approach steps, body-aware dash landings, 4-pass obstacle-safe enemy separation & wall flanking)"
-    ],
     "macosIsolatedSmoke": "codesign --verify --deep --strict passed, isolated HOME --headless --quit-after 5 exit 0",
     "unverified": [
       "Apple notarization",
       "visual regression baseline lane (not configured)",
       "performance benchmarks (not configured)",
       "physical iOS/Android hardware touch & FPS"
+    ],
+    "uiAndCombatUpgrades": [
+      "Native high-DPI NotoSansSC UI overlay (dynamic oversampling) over pure 240x426 pixel world (ADR 0006)",
+      "Calm context-aware progressive HUD (22px floating city dock, learned-only skill chips, strategy-gated badges, centered boss seal, auto-fading log whisper)",
+      "Two-way pixel combat animations & VFX, loot drop & magnetic pickup feedback, combat spacing & 4-pass obstacle-safe actor separation"
     ]
   }
 }
