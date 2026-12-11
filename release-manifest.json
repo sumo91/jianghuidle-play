@@ -1,11 +1,11 @@
 {
   "game": "JianghuIdle (江湖挂机录)",
-  "version": "v0.3.0-preview.20261210",
+  "version": "v0.4.0-preview.20261211",
   "godotVersion": "4.7.2.stable",
   "sourceRepo": "sumo91/jianghuidle",
-  "sourceCommitSha": "f2ae7ae6f2fe7db10c00c25b09ba463f8686c782",
+  "sourceCommitSha": "e9b7e8e37b4a4a12f00a351efcf5565221135494",
   "sourceWorkingTreeDirty": false,
-  "buildDateUtc": "2026-12-11T05:41:31Z",
+  "buildDateUtc": "2026-12-11T09:46:32Z",
   "web": {
     "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
     "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
@@ -24,7 +24,7 @@
       },
       "index.html": {
         "bytes": 5567,
-        "sha256": "3eec6304d22cbdb2cd2cdf9f88221f4448f251bb2dc256954a6d46bb994e229d"
+        "sha256": "e4171ffee45fa3937d255d3f928478bfa37998043d8c12066459df35edac7144"
       },
       "index.icon.png": {
         "bytes": 2293,
@@ -35,8 +35,8 @@
         "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
       },
       "index.pck": {
-        "bytes": 11808584,
-        "sha256": "ef1b9bca6f341e53271f82c65258e50e2c331ac3863f658517c3465b9b3dfa3c"
+        "bytes": 11838300,
+        "sha256": "87cca2f359034c810931db4bb2d8970dd20911602fd7aee9486a5f5a0b0cef84"
       },
       "index.png": {
         "bytes": 21443,
@@ -61,21 +61,24 @@
   },
   "verifiedScope": {
     "gdeckCheck": "PASS",
-    "gdeckUnit": "176/176 passed (11,439 assertions)",
+    "gdeckUnit": "208/208 passed (24,801 assertions)",
     "gdeckIntegrated": "5/5 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline)",
     "gdeckPixelInput": "4 resolutions passed (720x1280, 640x960, 540x1170, 1440x900), 0 nonuniform world 3x3 blocks",
-    "storyEditorTests": "PASS (node tools/story_editor/test.mjs)",
-    "macosIsolatedSmoke": "codesign --verify --deep --strict passed, isolated HOME --headless --quit-after 5 exit 0",
+    "storyEditorTests": "PASS (node tools/story_editor/test.mjs, including 47 invalid cases)",
+    "webPckIsolatedSmoke": "isolated temp HOME --headless --main-pack index.pck --quit-after 3 exit 0 (addons/flight_deck excluded cleanly)",
     "unverified": [
-      "Apple notarization",
+      "live browser WebGL runtime smoke on GitHub Pages",
+      "macOS desktop re-export for v0.4.0 (macos entry retains v0.3.0-preview.20261210)",
       "visual regression baseline lane (not configured)",
       "performance benchmarks (not configured)",
       "physical iOS/Android hardware touch & FPS"
     ],
-    "uiAndCombatUpgrades": [
-      "Native high-DPI NotoSansSC UI overlay (dynamic oversampling) over pure 240x426 pixel world (ADR 0006)",
-      "Calm context-aware progressive HUD (22px floating city dock, learned-only skill chips, strategy-gated badges, centered boss seal, auto-fading log whisper)",
-      "Distinct 4-sect silhouettes, 5 hero poses, humanoid/boss walk strides, 14 bespoke skill VFX, 3-phase strike curves, hit-stop, pixel-aligned camera shake, and dynamic impact lighting"
+    "campaignHighlights": [
+      "#11 [C1] Four-map combat balance re-anchoring, offensive swing cadence, auto_challenge_boss alignment & TTK suite",
+      "#14 [C2] Six-beat wuxia encounter state machine (approaching -> engaging -> fighting -> loot_pause) & <35% low-HP tension cues",
+      "#12 [C3] Directional basic-attack tapered blade streaks, 3-hit combo variation & diagonal target impact cut-lines",
+      "#15 [C4] 28x30 hero silhouettes across 4 profiles x 5 poses (124/124 byte-identical PNGs), 4-node dynamic scarf & hero-only foot halo",
+      "#13 [C5] Six-slot deterministic layered hero equipment paper-doll across WorldView, HUD portrait, Equipment drawer standee & DialogueBox"
     ]
   }
 }
