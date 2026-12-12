@@ -1,11 +1,11 @@
 {
   "game": "JianghuIdle (江湖挂机录)",
-  "version": "v0.4.0-preview.20261211",
+  "version": "v0.5.0-preview.20261212",
   "godotVersion": "4.7.2.stable",
   "sourceRepo": "sumo91/jianghuidle",
-  "sourceCommitSha": "e9b7e8e37b4a4a12f00a351efcf5565221135494",
+  "sourceCommitSha": "056c6c9001e832ef85395ff68a2c72a538847881",
   "sourceWorkingTreeDirty": false,
-  "buildDateUtc": "2026-12-11T09:46:32Z",
+  "buildDateUtc": "2026-12-12T15:19:00Z",
   "web": {
     "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
     "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
@@ -24,7 +24,7 @@
       },
       "index.html": {
         "bytes": 5567,
-        "sha256": "e4171ffee45fa3937d255d3f928478bfa37998043d8c12066459df35edac7144"
+        "sha256": "910efa674f3cf854223803d6856576eda8657ff99fecd77fe5c01300b59d09cc"
       },
       "index.icon.png": {
         "bytes": 2293,
@@ -35,8 +35,8 @@
         "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
       },
       "index.pck": {
-        "bytes": 11838300,
-        "sha256": "87cca2f359034c810931db4bb2d8970dd20911602fd7aee9486a5f5a0b0cef84"
+        "bytes": 13229188,
+        "sha256": "ee75af4d14098053967eb6c6883903591782cfabacdd8595ed422fca02791087"
       },
       "index.png": {
         "bytes": 21443,
@@ -61,24 +61,28 @@
   },
   "verifiedScope": {
     "gdeckCheck": "PASS",
-    "gdeckUnit": "208/208 passed (24,801 assertions)",
-    "gdeckIntegrated": "5/5 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline)",
-    "gdeckPixelInput": "4 resolutions passed (720x1280, 640x960, 540x1170, 1440x900), 0 nonuniform world 3x3 blocks",
+    "gdeckUnit": "256/256 passed",
+    "gdeckIntegrated": "11/11 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline, pixel-input, combat-pacing, pixel-quality-audit, debug-views, wave-cloth, water-reflections)",
+    "gdeckStandaloneScenarios": "pixel-input, combat-feel, hero-appearance passed",
+    "pixelQualityAuditStrict": "PASS on all 5 regions (flat_pct 2.24%-11.43% < 30%, local_contrast 0.115-0.252 >= 0.04, isolated_pct 1.26%-2.40% <= 2.5%, palette 120-208 <= 256, 0 nonuniform 3x3 blocks, 0 camera-pan mismatches across 99,258 overlap px)",
+    "deterministicAssets": "300/300 art PNGs byte-identical across consecutive builds",
     "storyEditorTests": "PASS (node tools/story_editor/test.mjs, including 47 invalid cases)",
+    "hangarAudit": "PASS (4 repos, 0 errors, 0 warnings)",
     "webPckIsolatedSmoke": "isolated temp HOME --headless --main-pack index.pck --quit-after 3 exit 0 (addons/flight_deck excluded cleanly)",
     "unverified": [
       "live browser WebGL runtime smoke on GitHub Pages",
-      "macOS desktop re-export for v0.4.0 (macos entry retains v0.3.0-preview.20261210)",
+      "macOS desktop re-export for v0.5.0 (macos entry retains v0.3.0-preview.20261210)",
       "visual regression baseline lane (not configured)",
       "performance benchmarks (not configured)",
       "physical iOS/Android hardware touch & FPS"
     ],
     "campaignHighlights": [
-      "#11 [C1] Four-map combat balance re-anchoring, offensive swing cadence, auto_challenge_boss alignment & TTK suite",
-      "#14 [C2] Six-beat wuxia encounter state machine (approaching -> engaging -> fighting -> loot_pause) & <35% low-HP tension cues",
-      "#12 [C3] Directional basic-attack tapered blade streaks, 3-hit combo variation & diagonal target impact cut-lines",
-      "#15 [C4] 28x30 hero silhouettes across 4 profiles x 5 poses (124/124 byte-identical PNGs), 4-node dynamic scarf & hero-only foot halo",
-      "#13 [C5] Six-slot deterministic layered hero equipment paper-doll across WorldView, HUD portrait, Equipment drawer standee & DialogueBox"
+      "#16 [V1-V8] Next-gen wuxia pixel pipeline: automated pixel auditor, 6-mode debug views (F8), 64^3 Oklab LUT + world-anchored Bayer4 + Landed Bloom, dual-output Shape x Form x Material normal/AO/rim props, parameterized variant recipes, seamless WaveCloth banners, tear-free water reflections + lantern streaks, declarative FeelTable",
+      "#26 [A1] Smooth quadratic point-light falloff (zero bullseye rings), recalibrated 5-biome Oklab LUTs/Mix Ramps & architectural LightOccluder2D shadow cores",
+      "#27 [A2] 20 seamless 64x64 paired albedo+normal ground tiles & eroded wheel-rutted natural roads across all 5 biomes",
+      "#28 [A3] Eroded multi-buttress organic cliff assemblies, chipped fort battlements/quoins & two-tier translucent cast shadows (sunset_valley dead8_pct 12.70% -> 0.00%)",
+      "#29 [A4] Re-sculpted all 72 actor/portrait/standee PNGs (wolves, 7 foes, 4 regional bosses, 4 town NPCs, 4 heroes) unified byte-for-byte with 6-slot HeroAppearance paper-doll",
+      "#30 [A5] 9 dual-output wuxia world-dressing micro-prop clusters across 95 deterministic non-walkable sites & strict 5-region visual quality ratchet"
     ]
   }
 }
