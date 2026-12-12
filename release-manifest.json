@@ -1,11 +1,11 @@
 {
   "game": "JianghuIdle (江湖挂机录)",
-  "version": "v0.5.0-preview.20261212",
+  "version": "v0.5.1-preview.20261212",
   "godotVersion": "4.7.2.stable",
   "sourceRepo": "sumo91/jianghuidle",
-  "sourceCommitSha": "056c6c9001e832ef85395ff68a2c72a538847881",
+  "sourceCommitSha": "b1137255cb2868f8916f9e10696cb68095a3c6f7",
   "sourceWorkingTreeDirty": false,
-  "buildDateUtc": "2026-12-12T15:19:00Z",
+  "buildDateUtc": "2026-12-12T15:49:56Z",
   "web": {
     "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
     "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
@@ -24,7 +24,7 @@
       },
       "index.html": {
         "bytes": 5567,
-        "sha256": "910efa674f3cf854223803d6856576eda8657ff99fecd77fe5c01300b59d09cc"
+        "sha256": "454a6ab583799e8bd9afb861e174c4faa713c1a60874b65f3d5be07a700c2338"
       },
       "index.icon.png": {
         "bytes": 2293,
@@ -35,8 +35,8 @@
         "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
       },
       "index.pck": {
-        "bytes": 13229188,
-        "sha256": "ee75af4d14098053967eb6c6883903591782cfabacdd8595ed422fca02791087"
+        "bytes": 13225220,
+        "sha256": "756642edb2a0add2500723d9f146584b45ad8c6ba166a2de91b860b0b065c2f2"
       },
       "index.png": {
         "bytes": 21443,
@@ -61,17 +61,16 @@
   },
   "verifiedScope": {
     "gdeckCheck": "PASS",
-    "gdeckUnit": "256/256 passed",
+    "gdeckUnit": "257/257 passed, 77373 assertions",
     "gdeckIntegrated": "11/11 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline, pixel-input, combat-pacing, pixel-quality-audit, debug-views, wave-cloth, water-reflections)",
-    "gdeckStandaloneScenarios": "pixel-input, combat-feel, hero-appearance passed",
-    "pixelQualityAuditStrict": "PASS on all 5 regions (flat_pct 2.24%-11.43% < 30%, local_contrast 0.115-0.252 >= 0.04, isolated_pct 1.26%-2.40% <= 2.5%, palette 120-208 <= 256, 0 nonuniform 3x3 blocks, 0 camera-pan mismatches across 99,258 overlap px)",
-    "deterministicAssets": "300/300 art PNGs byte-identical across consecutive builds",
+    "gdeckStandaloneScenarios": "hero-appearance, hero-presence, combat-feel passed",
+    "pixelQualityAuditStrict": "All 5 regions passed hard limits. ADVISORY on texture metrics. Flat share 3.43%-11.42%, contrast 0.115-0.244, isolated pixels 0.90%-2.41%, 121-211 colors, zero broken 3x3 blocks and zero pan mismatches.",
     "storyEditorTests": "PASS (node tools/story_editor/test.mjs, including 47 invalid cases)",
     "hangarAudit": "PASS (4 repos, 0 errors, 0 warnings)",
-    "webPckIsolatedSmoke": "isolated temp HOME --headless --main-pack index.pck --quit-after 3 exit 0 (addons/flight_deck excluded cleanly)",
+    "webPckIsolatedSmoke": "Isolated HOME, --headless --main-pack index.pck --quit-after 3 exited 0 without errors. Exported from a clean source archive with the Flight Deck autoload and editor plugin disabled for distribution.",
     "unverified": [
       "live browser WebGL runtime smoke on GitHub Pages",
-      "macOS desktop re-export for v0.5.0 (macos entry retains v0.3.0-preview.20261210)",
+      "macOS desktop re-export (retains v0.3.0-preview.20261210)",
       "visual regression baseline lane (not configured)",
       "performance benchmarks (not configured)",
       "physical iOS/Android hardware touch & FPS"
@@ -82,7 +81,8 @@
       "#27 [A2] 20 seamless 64x64 paired albedo+normal ground tiles & eroded wheel-rutted natural roads across all 5 biomes",
       "#28 [A3] Eroded multi-buttress organic cliff assemblies, chipped fort battlements/quoins & two-tier translucent cast shadows (sunset_valley dead8_pct 12.70% -> 0.00%)",
       "#29 [A4] Re-sculpted all 72 actor/portrait/standee PNGs (wolves, 7 foes, 4 regional bosses, 4 town NPCs, 4 heroes) unified byte-for-byte with 6-slot HeroAppearance paper-doll",
-      "#30 [A5] 9 dual-output wuxia world-dressing micro-prop clusters across 95 deterministic non-walkable sites & strict 5-region visual quality ratchet"
+      "#30 [A5] 9 dual-output wuxia world-dressing micro-prop clusters across 95 deterministic non-walkable sites & strict 5-region visual quality ratchet",
+      "Playtest follow-up: softer East Road and Sunset Valley terrain, world-locked 2x2 dithering, revised silhouettes, poses, portraits and equipment art for four hero profiles."
     ]
   }
 }
