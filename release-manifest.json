@@ -1,53 +1,65 @@
 {
-  "game": "JianghuIdle (江湖挂机录)",
-  "version": "v0.5.1-preview.20261212",
-  "godotVersion": "4.7.2.stable",
-  "sourceRepo": "sumo91/jianghuidle",
-  "sourceCommitSha": "b1137255cb2868f8916f9e10696cb68095a3c6f7",
-  "sourceWorkingTreeDirty": false,
-  "buildDateUtc": "2026-12-12T15:49:56Z",
-  "web": {
-    "pagesUrl": "https://sumo91.github.io/jianghuidle-play/",
-    "renderer": "WebGL 2.0 (single-threaded, no SharedArrayBuffer required)",
-    "files": {
-      "index.apple-touch-icon.png": {
-        "bytes": 6263,
-        "sha256": "a3e7b5a7bfff9dd8384801d744dcd6ab934bf28ef52791545fd4c2cb0ebe228d"
-      },
-      "index.audio.position.worklet.js": {
-        "bytes": 2973,
-        "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
-      },
-      "index.audio.worklet.js": {
-        "bytes": 7298,
-        "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
-      },
-      "index.html": {
-        "bytes": 5567,
-        "sha256": "454a6ab583799e8bd9afb861e174c4faa713c1a60874b65f3d5be07a700c2338"
-      },
-      "index.icon.png": {
-        "bytes": 2293,
-        "sha256": "323d98f8e7930d719438a0ca7482b541d3524abb03eb44b8da6f05b9f968da42"
-      },
-      "index.js": {
-        "bytes": 279815,
-        "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
-      },
-      "index.pck": {
-        "bytes": 13225220,
-        "sha256": "756642edb2a0add2500723d9f146584b45ad8c6ba166a2de91b860b0b065c2f2"
-      },
-      "index.png": {
-        "bytes": 21443,
-        "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
-      },
-      "index.wasm": {
-        "bytes": 39514754,
-        "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
-      }
+  "game": "JianghuIdle",
+  "source_repo": "sumo91/jianghuidle",
+  "source_sha": "38dd5408fa1a10e70250fa20fa7009ace1a34094",
+  "build_date": "2026-12-14T10:53:06Z",
+  "scenarios": [
+    "song_jianghu",
+    "dark_wulin"
+  ],
+  "godot": "4.7.2.stable.official.ed1daf0bf",
+  "thread_support": false,
+  "files": {
+    "index.apple-touch-icon.png": {
+      "bytes": 6263,
+      "sha256": "a3e7b5a7bfff9dd8384801d744dcd6ab934bf28ef52791545fd4c2cb0ebe228d"
+    },
+    "index.audio.position.worklet.js": {
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    "index.audio.worklet.js": {
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    "index.html": {
+      "bytes": 5567,
+      "sha256": "55a8d3b167c0f89a18ef58b310cb0e98b9c802ce7921215ad6acf74612f1df34"
+    },
+    "index.icon.png": {
+      "bytes": 2293,
+      "sha256": "323d98f8e7930d719438a0ca7482b541d3524abb03eb44b8da6f05b9f968da42"
+    },
+    "index.js": {
+      "bytes": 279815,
+      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+    },
+    "index.pck": {
+      "bytes": 15986040,
+      "sha256": "b2cc3f8986e92f5c0d1c9e1ea760a623bf1ce1f04ee62a3f2ec6ad3d55c52218"
+    },
+    "index.png": {
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    "index.wasm": {
+      "bytes": 39514754,
+      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
     }
   },
+  "verified_scope": [
+    "Clean main source archive, Flight Deck plugin and probe removed for export. Web release WASM matches web_nothreads_release.zip byte for byte.",
+    "All 1191 PCK entries checked against internal MD5. No tests, tools, docs, .gdeck, qa, addons, android, build or art-source paths.",
+    "All game/scenarios JSON matched source including the scenario index, five dark_wulin maps and six dark story files. Both dark campaign scripts compiled and remapped, 207 dark assets resolved.",
+    "Isolated HOME and standalone PCK boot with --headless --quit-after 2, exit 0 without errors.",
+    "Local Chromium 152 WebGL 2 canvas on Mac mini, fresh incognito session. Played Song through act 3 courier unlock, used settings to switch to dark_wulin, crafted and equipped an item, manually saved.",
+    "IndexedDB /userfs contained separate progress files and last scenario preference. Reload restored dark_wulin at lantian_post with 75 coins and power 539. UI switch back restored level 4 Song and offline report. No observed console, page, WASM, missing-resource or HTTP errors."
+  ],
+  "unverified": [
+    "Full campaign and V1.5 gameplay in browser",
+    "Physical mobile devices and performance",
+    "macOS rebuild (previous release retained)"
+  ],
   "macos": {
     "filename": "JianghuIdle.zip",
     "bundleName": "JianghuIdle.app",
@@ -58,31 +70,5 @@
     "sha256": "cf870025f28886a84c7a28ab5584e9caae2469b063e886ee477dbf5e3b34ee77",
     "releaseTag": "v0.3.0-preview.20261210",
     "downloadUrl": "https://github.com/sumo91/jianghuidle-play/releases/download/v0.3.0-preview.20261210/JianghuIdle.zip"
-  },
-  "verifiedScope": {
-    "gdeckCheck": "PASS",
-    "gdeckUnit": "257/257 passed, 77373 assertions",
-    "gdeckIntegrated": "11/11 passed (check, unit, boot-smoke, jianghu-core-loop, onboarding-mainline, pixel-input, combat-pacing, pixel-quality-audit, debug-views, wave-cloth, water-reflections)",
-    "gdeckStandaloneScenarios": "hero-appearance, hero-presence, combat-feel passed",
-    "pixelQualityAuditStrict": "All 5 regions passed hard limits. ADVISORY on texture metrics. Flat share 3.43%-11.42%, contrast 0.115-0.244, isolated pixels 0.90%-2.41%, 121-211 colors, zero broken 3x3 blocks and zero pan mismatches.",
-    "storyEditorTests": "PASS (node tools/story_editor/test.mjs, including 47 invalid cases)",
-    "hangarAudit": "PASS (4 repos, 0 errors, 0 warnings)",
-    "webPckIsolatedSmoke": "Isolated HOME, --headless --main-pack index.pck --quit-after 3 exited 0 without errors. Exported from a clean source archive with the Flight Deck autoload and editor plugin disabled for distribution.",
-    "unverified": [
-      "live browser WebGL runtime smoke on GitHub Pages",
-      "macOS desktop re-export (retains v0.3.0-preview.20261210)",
-      "visual regression baseline lane (not configured)",
-      "performance benchmarks (not configured)",
-      "physical iOS/Android hardware touch & FPS"
-    ],
-    "campaignHighlights": [
-      "#16 [V1-V8] Next-gen wuxia pixel pipeline: automated pixel auditor, 6-mode debug views (F8), 64^3 Oklab LUT + world-anchored Bayer4 + Landed Bloom, dual-output Shape x Form x Material normal/AO/rim props, parameterized variant recipes, seamless WaveCloth banners, tear-free water reflections + lantern streaks, declarative FeelTable",
-      "#26 [A1] Smooth quadratic point-light falloff (zero bullseye rings), recalibrated 5-biome Oklab LUTs/Mix Ramps & architectural LightOccluder2D shadow cores",
-      "#27 [A2] 20 seamless 64x64 paired albedo+normal ground tiles & eroded wheel-rutted natural roads across all 5 biomes",
-      "#28 [A3] Eroded multi-buttress organic cliff assemblies, chipped fort battlements/quoins & two-tier translucent cast shadows (sunset_valley dead8_pct 12.70% -> 0.00%)",
-      "#29 [A4] Re-sculpted all 72 actor/portrait/standee PNGs (wolves, 7 foes, 4 regional bosses, 4 town NPCs, 4 heroes) unified byte-for-byte with 6-slot HeroAppearance paper-doll",
-      "#30 [A5] 9 dual-output wuxia world-dressing micro-prop clusters across 95 deterministic non-walkable sites & strict 5-region visual quality ratchet",
-      "Playtest follow-up: softer East Road and Sunset Valley terrain, world-locked 2x2 dithering, revised silhouettes, poses, portraits and equipment art for four hero profiles."
-    ]
   }
 }
