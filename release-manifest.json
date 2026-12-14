@@ -1,8 +1,8 @@
 {
   "game": "JianghuIdle",
   "source_repo": "sumo91/jianghuidle",
-  "source_sha": "38dd5408fa1a10e70250fa20fa7009ace1a34094",
-  "build_date": "2026-12-14T10:53:06Z",
+  "source_sha": "e50e3fecc4bc03dae5101b11ac60a30b1cef2e63",
+  "build_date": "2026-12-14T13:22:42Z",
   "scenarios": [
     "song_jianghu",
     "dark_wulin"
@@ -24,7 +24,7 @@
     },
     "index.html": {
       "bytes": 5567,
-      "sha256": "55a8d3b167c0f89a18ef58b310cb0e98b9c802ce7921215ad6acf74612f1df34"
+      "sha256": "2dedc3214d4f266b546563a4771cef64b3711fefa9feddf8dcb1d854c3d4cde6"
     },
     "index.icon.png": {
       "bytes": 2293,
@@ -35,8 +35,8 @@
       "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
     },
     "index.pck": {
-      "bytes": 15986040,
-      "sha256": "b2cc3f8986e92f5c0d1c9e1ea760a623bf1ce1f04ee62a3f2ec6ad3d55c52218"
+      "bytes": 15987112,
+      "sha256": "418667342216777635abe435a6e1f8201cfdf7ec07b078cdcc156eeaf132ad73"
     },
     "index.png": {
       "bytes": 21443,
@@ -48,12 +48,11 @@
     }
   },
   "verified_scope": [
-    "Clean main source archive, Flight Deck plugin and probe removed for export. Web release WASM matches web_nothreads_release.zip byte for byte.",
-    "All 1191 PCK entries checked against internal MD5. No tests, tools, docs, .gdeck, qa, addons, android, build or art-source paths.",
-    "All game/scenarios JSON matched source including the scenario index, five dark_wulin maps and six dark story files. Both dark campaign scripts compiled and remapped, 207 dark assets resolved.",
-    "Isolated HOME and standalone PCK boot with --headless --quit-after 2, exit 0 without errors.",
-    "Local Chromium 152 WebGL 2 canvas on Mac mini, fresh incognito session. Played Song through act 3 courier unlock, used settings to switch to dark_wulin, crafted and equipped an item, manually saved.",
-    "IndexedDB /userfs contained separate progress files and last scenario preference. Reload restored dark_wulin at lantian_post with 75 coins and power 539. UI switch back restored level 4 Song and offline report. No observed console, page, WASM, missing-resource or HTTP errors."
+    "Fresh main archive, probe and editor plugin removed. Web release WASM matched the single-threaded Godot release template.",
+    "All 1191 PCK entries passed internal MD5 verification. No development directories. All 16 scenario JSON files matched source.",
+    "Standalone PCK boot with isolated HOME and --headless --quit-after 3, exit 0 without errors.",
+    "GDeck check, 357 unit cases, integrated 19/19, dark-wulin-playthrough and five supplemental scenarios passed. Supplemental runs emitted ObjectDB warnings on shutdown.",
+    "Local Chromium WebGL, fresh origins. ?scenario=dark_wulin opened Lantian Post. Default Song prologue showed 卷 before 策, opened the scenario menu and allowed a switch to 终南旧录 after skipping the prologue. A misspelled ID restored the prior dark_wulin preference at portrait size. No browser errors observed."
   ],
   "unverified": [
     "Full campaign and V1.5 gameplay in browser",
