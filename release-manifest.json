@@ -1,8 +1,8 @@
 {
   "game": "JianghuIdle",
   "source_repo": "sumo91/jianghuidle",
-  "source_sha": "e50e3fecc4bc03dae5101b11ac60a30b1cef2e63",
-  "build_date": "2026-12-14T13:22:42Z",
+  "source_sha": "894e9b25322b54d4a4d0fcbe0f65bf36025b85f9",
+  "build_date": "2026-12-15T08:44:52Z",
   "scenarios": [
     "song_jianghu",
     "dark_wulin"
@@ -24,7 +24,7 @@
     },
     "index.html": {
       "bytes": 5567,
-      "sha256": "2dedc3214d4f266b546563a4771cef64b3711fefa9feddf8dcb1d854c3d4cde6"
+      "sha256": "2b7d539a071ead03d86a88d5d22d4782f9ec11039ca623b28186264079ca684f"
     },
     "index.icon.png": {
       "bytes": 2293,
@@ -35,8 +35,8 @@
       "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
     },
     "index.pck": {
-      "bytes": 15987112,
-      "sha256": "418667342216777635abe435a6e1f8201cfdf7ec07b078cdcc156eeaf132ad73"
+      "bytes": 16017708,
+      "sha256": "dc6475767e2eb4330803a2c6c2d05410ec1168e4d50942799f41e58513c80830"
     },
     "index.png": {
       "bytes": 21443,
@@ -48,14 +48,13 @@
     }
   },
   "verified_scope": [
-    "Fresh main archive, probe and editor plugin removed. Web release WASM matched the single-threaded Godot release template.",
-    "All 1191 PCK entries passed internal MD5 verification. No development directories. All 16 scenario JSON files matched source.",
-    "Standalone PCK boot with isolated HOME and --headless --quit-after 3, exit 0 without errors.",
-    "GDeck check, 357 unit cases, integrated 19/19, dark-wulin-playthrough and five supplemental scenarios passed. Supplemental runs emitted ObjectDB warnings on shutdown.",
-    "Local Chromium WebGL, fresh origins. ?scenario=dark_wulin opened Lantian Post. Default Song prologue showed 卷 before 策, opened the scenario menu and allowed a switch to 终南旧录 after skipping the prologue. A misspelled ID restored the prior dark_wulin preference at portrait size. No browser errors observed."
+    "Fresh main archive (894e9b2), FlightDeck probe autoload and editor plugin removed prior to Web release export.",
+    "All 1195 PCK entries passed internal MD5 verification with 0 dev/test/addon leaks and all 16 scenario JSON files intact.",
+    "Standalone PCK boot in isolated temp directory & HOME with --headless --quit-after 3 exited 0 without errors.",
+    "gdeck check (0 warnings, 0 errors), gdeck unit (375/375 cases, 92,439 assertions), and 18/18 gameplay/presentation scenarios passed on source commit 894e9b2."
   ],
   "unverified": [
-    "Full campaign and V1.5 gameplay in browser",
+    "Interactive browser WebGL run on this commit",
     "Physical mobile devices and performance",
     "macOS rebuild (previous release retained)"
   ],
