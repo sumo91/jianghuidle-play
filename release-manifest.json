@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sourceSha": "17402781264572f2288864033ea2c40be4847b8d",
-  "buildDate": "2026-12-31T15:53:39+00:00",
+  "sourceSha": "88ccfb2a7fd2f904456c52a7fc4ac7a0e7e48073",
+  "buildDate": "2026-12-31T16:07:38+00:00",
   "publishReady": true,
   "godotVersion": "4.8.stable.official.6b1d9928d",
   "target": "web",
@@ -29,7 +29,7 @@
     {
       "path": "index.html",
       "size": 8900,
-      "sha256": "8600723fec546b9e2298cb61bdd175a8e3cdd544b80e7b877e52522c056f781b"
+      "sha256": "e5e4c2674016a3b69499cdf4e68713a1a464bda9c7edb15ca6b804c0f0c27973"
     },
     {
       "path": "index.icon.png",
@@ -43,8 +43,8 @@
     },
     {
       "path": "index.pck",
-      "size": 14223116,
-      "sha256": "489b85a4c47dee80de85d859b91c5792679dc35f4c3a27152612b6b7a4a08b9b"
+      "size": 14225004,
+      "sha256": "979537c9e865ea1dcc0e90706e23f59d7123281c13160c16a88e83a6d975b650"
     },
     {
       "path": "index.png",
@@ -61,8 +61,7 @@
     "Godot 4.8.stable Web release export (no threads, FlightDeckProbe stripped)",
     "PCK v4 audit: 1,219 entries MD5 verified, 0 dev/test/addon leaks, 16 scenario JSONs, 3 font notices",
     "Isolated headless PCK boot (3 frames, exit 0, 0 errors)",
-    "Edge 159 WebGL2 browser verification: 1440x900 wide, 390x844 mobile portrait, ?scenario=dark_wulin (0 console/shader/network errors, IndexedDB /userfs mounted)",
-    "Source regression: gdeck check (0 errors), Hangar audit (0 errors, 0 warnings), 418/420 unit cases (only 2 known Godot 4.8 PNG byte-identity cases), 8/8 integrated scenarios"
+    "Restart Current Save verified: 7/7 unit tests + 20/20 regression tests + pixel-input & presentation-playthrough + Hangar audit 0 errors / 0 warnings"
   ],
   "unverifiedItems": [
     "Physical mobile Safari / Chrome touch devices",
