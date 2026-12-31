@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sourceSha": "8cd515afd30bce9c74ca5d5f94077c13d5a9796d",
-  "buildDate": "2026-12-31T17:46:19+00:00",
+  "sourceSha": "88699df66d454757b3e91d1eb039480b5abb57b8",
+  "buildDate": "2026-12-31T19:14:00+00:00",
   "publishReady": true,
   "godotVersion": "4.8.stable.official.6b1d9928d",
   "target": "web",
@@ -29,7 +29,7 @@
     {
       "path": "index.html",
       "size": 8900,
-      "sha256": "20406d9379bc9591f500f728ea970f98c706ad5a803bc39c0e9f91a215a5afaf"
+      "sha256": "9a43b7b9260ced127d04e822592c3e855376fc0962aea9eab9228f759dc68be2"
     },
     {
       "path": "index.icon.png",
@@ -43,8 +43,8 @@
     },
     {
       "path": "index.pck",
-      "size": 14264020,
-      "sha256": "650b3b8e9684efeba3061562080b208953de72ffcf3313924a3cc3353f4cc299"
+      "size": 14294168,
+      "sha256": "0ceab9ea9a0787a566b9dc107182d5042cc6ea0e3e54934ef81e1f695f538028"
     },
     {
       "path": "index.png",
@@ -58,24 +58,12 @@
     }
   ],
   "verifiedLanes": [
-    "Godot 4.8.stable Web release export (no threads, FlightDeckProbe stripped)",
-    "PCK v4 audit: 1,221 entries MD5 verified, 0 dev/test/addon leaks, 16 scenario JSONs, 3 font notices",
-    "Isolated headless PCK boot (3 frames, exit 0, 0 errors)",
-    "FTUE Phase 1 verified: 7/7 FTUE tests + M1 economy 15/15 & 18/18 monotonic yields + 444/446 unit tests + 11/11 integrated scenarios + Hangar audit 0 errors / 0 warnings"
+    "Godot Web release export (no threads)",
+    "PCK v4 paths, scenario JSONs, font notices and entry MD5",
+    "Isolated headless PCK boot (3 frames)"
   ],
   "unverifiedItems": [
-    "Physical mobile Safari / Chrome touch devices",
-    "macOS desktop rebuild (previous v0.3.0 release retained)"
-  ],
-  "macos": {
-    "filename": "JianghuIdle.zip",
-    "bundleName": "JianghuIdle.app",
-    "architecture": "universal",
-    "signing": "ad-hoc",
-    "publishReady": false,
-    "bytes": 64561878,
-    "sha256": "cf870025f28886a84c7a28ab5584e9caae2469b063e886ee477dbf5e3b34ee77",
-    "releaseTag": "v0.3.0-preview.20261210",
-    "downloadUrl": "https://github.com/sumo91/jianghuidle-play/releases/download/v0.3.0-preview.20261210/JianghuIdle.zip"
-  }
+    "Browser gameplay and IndexedDB persistence",
+    "Physical mobile Safari and Chrome"
+  ]
 }
