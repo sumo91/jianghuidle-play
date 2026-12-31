@@ -1,62 +1,72 @@
 {
-  "game": "JianghuIdle",
-  "source_repo": "sumo91/jianghuidle",
-  "source_sha": "894e9b25322b54d4a4d0fcbe0f65bf36025b85f9",
-  "build_date": "2026-12-15T08:44:52Z",
+  "schemaVersion": 1,
+  "sourceSha": "17402781264572f2288864033ea2c40be4847b8d",
+  "buildDate": "2026-12-31T15:53:39+00:00",
+  "publishReady": true,
+  "godotVersion": "4.8.stable.official.6b1d9928d",
+  "target": "web",
+  "threadSupport": false,
   "scenarios": [
     "song_jianghu",
     "dark_wulin"
   ],
-  "godot": "4.7.2.stable.official.ed1daf0bf",
-  "thread_support": false,
-  "files": {
-    "index.apple-touch-icon.png": {
-      "bytes": 6263,
+  "artifacts": [
+    {
+      "path": "index.apple-touch-icon.png",
+      "size": 6263,
       "sha256": "a3e7b5a7bfff9dd8384801d744dcd6ab934bf28ef52791545fd4c2cb0ebe228d"
     },
-    "index.audio.position.worklet.js": {
-      "bytes": 2973,
-      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    {
+      "path": "index.audio.position.worklet.js",
+      "size": 2968,
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9"
     },
-    "index.audio.worklet.js": {
-      "bytes": 7298,
+    {
+      "path": "index.audio.worklet.js",
+      "size": 7298,
       "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
     },
-    "index.html": {
-      "bytes": 5567,
-      "sha256": "2b7d539a071ead03d86a88d5d22d4782f9ec11039ca623b28186264079ca684f"
+    {
+      "path": "index.html",
+      "size": 8900,
+      "sha256": "8600723fec546b9e2298cb61bdd175a8e3cdd544b80e7b877e52522c056f781b"
     },
-    "index.icon.png": {
-      "bytes": 2293,
+    {
+      "path": "index.icon.png",
+      "size": 2293,
       "sha256": "323d98f8e7930d719438a0ca7482b541d3524abb03eb44b8da6f05b9f968da42"
     },
-    "index.js": {
-      "bytes": 279815,
-      "sha256": "33c94cb3175f3333b82e2a3be5e8e86f77986f0aa2042b1631f6367a4e5bb6ba"
+    {
+      "path": "index.js",
+      "size": 282807,
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16"
     },
-    "index.pck": {
-      "bytes": 16017708,
-      "sha256": "dc6475767e2eb4330803a2c6c2d05410ec1168e4d50942799f41e58513c80830"
+    {
+      "path": "index.pck",
+      "size": 14223116,
+      "sha256": "489b85a4c47dee80de85d859b91c5792679dc35f4c3a27152612b6b7a4a08b9b"
     },
-    "index.png": {
-      "bytes": 21443,
+    {
+      "path": "index.png",
+      "size": 21443,
       "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
     },
-    "index.wasm": {
-      "bytes": 39514754,
-      "sha256": "fc74679e3b97f76878947fcd4fbe1268cbfa6188182a2e33bbc3f5dc9bfa57d0"
+    {
+      "path": "index.wasm",
+      "size": 32012415,
+      "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0"
     }
-  },
-  "verified_scope": [
-    "Fresh main archive (894e9b2), FlightDeck probe autoload and editor plugin removed prior to Web release export.",
-    "All 1195 PCK entries passed internal MD5 verification with 0 dev/test/addon leaks and all 16 scenario JSON files intact.",
-    "Standalone PCK boot in isolated temp directory & HOME with --headless --quit-after 3 exited 0 without errors.",
-    "gdeck check (0 warnings, 0 errors), gdeck unit (375/375 cases, 92,439 assertions), and 18/18 gameplay/presentation scenarios passed on source commit 894e9b2."
   ],
-  "unverified": [
-    "Interactive browser WebGL run on this commit",
-    "Physical mobile devices and performance",
-    "macOS rebuild (previous release retained)"
+  "verifiedLanes": [
+    "Godot 4.8.stable Web release export (no threads, FlightDeckProbe stripped)",
+    "PCK v4 audit: 1,219 entries MD5 verified, 0 dev/test/addon leaks, 16 scenario JSONs, 3 font notices",
+    "Isolated headless PCK boot (3 frames, exit 0, 0 errors)",
+    "Edge 159 WebGL2 browser verification: 1440x900 wide, 390x844 mobile portrait, ?scenario=dark_wulin (0 console/shader/network errors, IndexedDB /userfs mounted)",
+    "Source regression: gdeck check (0 errors), Hangar audit (0 errors, 0 warnings), 418/420 unit cases (only 2 known Godot 4.8 PNG byte-identity cases), 8/8 integrated scenarios"
+  ],
+  "unverifiedItems": [
+    "Physical mobile Safari / Chrome touch devices",
+    "macOS desktop rebuild (previous v0.3.0 release retained)"
   ],
   "macos": {
     "filename": "JianghuIdle.zip",

@@ -1,220 +1,187 @@
 <!DOCTYPE html>
-<html lang="en">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
-		<title>JianghuIdle</title>
-		<style>
-html, body, #canvas {
-	margin: 0;
-	padding: 0;
-	border: 0;
-}
-
-body {
-	color: white;
-	background-color: black;
-	overflow: hidden;
-	touch-action: none;
-}
-
-#canvas {
-	display: block;
-}
-
-#canvas:focus {
-	outline: none;
-}
-
-#status, #status-splash, #status-progress {
-	position: absolute;
-	left: 0;
-	right: 0;
-}
-
-#status, #status-splash {
-	top: 0;
-	bottom: 0;
-}
-
-#status {
-	background-color: #242424;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	visibility: hidden;
-}
-
-#status-splash {
-	max-height: 100%;
-	max-width: 100%;
-	margin: auto;
-}
-
-#status-splash.show-image--false {
-	display: none;
-}
-
-#status-splash.fullsize--true {
-	height: 100%;
-	width: 100%;
-	object-fit: contain;
-}
-
-#status-splash.use-filter--false {
-	image-rendering: pixelated;
-}
-
-#status-progress, #status-notice {
-	display: none;
-}
-
-#status-progress {
-	bottom: 10%;
-	width: 50%;
-	margin: 0 auto;
-}
-
-#status-notice {
-	background-color: #5b3943;
-	border-radius: 0.5rem;
-	border: 1px solid #9b3943;
-	color: #e0e0e0;
-	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
-	line-height: 1.3;
-	margin: 0 2rem;
-	overflow: hidden;
-	padding: 1rem;
-	text-align: center;
-	z-index: 1;
-}
-		</style>
-		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<title>江湖挂机录 · JianghuIdle</title>
+	<meta name="application-name" content="JianghuIdle">
+	<meta name="description" content="宋风像素武侠增量 RPG。择派习武，行走江湖，在《宋风江湖》与《终南旧录》之间自由切换。">
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="zh_CN">
+	<meta property="og:title" content="江湖挂机录 · JianghuIdle">
+	<meta property="og:description" content="宋风像素武侠增量 RPG · 支持《宋风江湖》与《终南旧录》">
+	<meta name="theme-color" content="#131624">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover">
+	<style>
+		* { box-sizing: border-box; }
+		html, body {
+			margin: 0; width: 100vw; height: 100vh; height: 100dvh;
+			background: #131624; color: #f7e7c6; overflow: hidden;
+			overscroll-behavior: none; touch-action: none; user-select: none;
+			-webkit-user-select: none; -webkit-touch-callout: none;
+			font: 14px/1.65 "PingFang SC", "Microsoft YaHei", sans-serif;
+		}
+		#canvas {
+			display: block; outline: none; position: absolute;
+			left: env(safe-area-inset-left); top: env(safe-area-inset-top);
+			max-width: calc(100% - env(safe-area-inset-left) - env(safe-area-inset-right));
+			max-height: calc(100% - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+		}
+		#status {
+			position: fixed; inset: 0; height: 100%; text-align: center;
+			display: grid; place-items: center; overflow: hidden;
+			background: radial-gradient(ellipse at 50% 30%, #263943, transparent 65%), #131624;
+			transition: opacity .48s ease-out;
+		}
+		#status.ready { opacity: 0; pointer-events: none; }
+		#hills { position: absolute; bottom: 0; width: 100%; height: 51%; }
+		main { position: relative; width: min(90%, 34rem); padding: 1rem 0; }
+		#seal { width: clamp(52px, 13vmin, 102px); display: block; margin: 0 auto; }
+		h1 {
+			font: 600 clamp(32px, 7vmin, 62px)/1.3 "Songti SC", "STSong", "SimSun", serif;
+			letter-spacing: .16em; text-indent: .16em; margin: .35em 0 .18em;
+			color: #f4d9a1; text-shadow: 0 3px 12px #101322;
+		}
+		p { margin: 0; text-wrap: balance; }
+		#subtitle { color: #c2d6ce; font-size: clamp(12px, 1.8vmin, 16px); }
+		#track {
+			width: 85%; height: 5px; margin: clamp(25px, 6vh, 60px) auto 15px;
+			background: #0f1721; box-shadow: 0 0 0 1px #bfa16a66;
+		}
+		#fill {
+			height: 100%; transform-origin: left; transform: scaleX(0); transition: transform .25s;
+			background: linear-gradient(90deg, #508e89, #a7e4cf 65%, #f6ce80);
+			box-shadow: 0 0 12px #94ffde52;
+		}
+		#progress { font-size: clamp(12px, 1.7vmin, 14px); font-variant-numeric: tabular-nums; color: #b9d9cb; }
+		#notice { margin-top: 2em; color: #f8ddbb; }
+		button {
+			margin-top: 1em; padding: .6em 2em; font: inherit; cursor: pointer;
+			border: 1px solid #ddb776; background: #27393a; color: #ffe7bd;
+		}
+		button:hover, button:focus-visible { background: #335250; }
+		@media (max-height: 420px) {
+			#seal { width: 44px; } h1 { font-size: 28px; } #notice { margin-top: .5em; }
+		}
+		@media (prefers-reduced-motion: reduce) { #status, #fill { transition: none; } }
+	</style>
+	<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<style>html,body{background-color:#131624;width:100%;height:100%;overflow:hidden;}#status{background-color:#131624;}</style>
-	</head>
-	<body>
-		<canvas id="canvas">
-			Your browser does not support the canvas tag.
-		</canvas>
 
-		<noscript>
-			Your browser does not support JavaScript.
-		</noscript>
+</head>
+<body>
+	<canvas id="canvas" tabindex="0" aria-label="江湖挂机录">请使用支持 Canvas 的浏览器。</canvas>
+	<div id="status">
+		<svg id="hills" viewBox="0 0 1200 350" preserveAspectRatio="none" aria-hidden="true">
+			<defs>
+				<linearGradient id="mist" x2="0" y2="1">
+					<stop stop-color="#496463"/><stop offset="1" stop-color="#18202e" stop-opacity="0"/>
+				</linearGradient>
+			</defs>
+			<path fill="url(#mist)" opacity=".56" d="M0 18 61 90 81 83 125 130 170 152 213 140 298 199 354 168 400 197 466 224 585 254 707 215 764 219 833 172 875 187 952 103 995 130 1080 98 1120 49 1152 58 1200 0V335H0Z"/>
+			<path fill="#141c2a" d="M0 83 69 120 128 199 172 181 198 204 260 236 278 235 345 271 478 291 736 291 856 251 886 251 981 191 1021 204 1112 123 1146 139 1200 91V350H0Z"/>
+			<path fill="#101522" d="M0 176 83 235 113 232 185 277 445 321 820 332 1040 275 1100 233 1148 249 1200 208V350H0Z"/>
+			<path stroke="#91aca1" opacity=".32" d="M353 294h390m-243 8h342m-462 8h212m45 4h118"/>
+		</svg>
+		<main>
+			<svg id="seal" viewBox="0 0 96 96" aria-hidden="true" fill="none">
+				<circle cx="48" cy="48" r="45" stroke="#e1bd7e" stroke-width="1.5"/>
+				<circle cx="61" cy="30" r="11" fill="#e6b66d"/>
+				<path d="M9 61 32 34 44 48 53 40 83 65M17 67 41 39 60 60 67 55 79 68" stroke="#91c6b4" stroke-width="3" stroke-linejoin="round"/>
+				<path d="M21 71h54M33 77h28M46 83h8" stroke="#dfbd83" stroke-width="2"/>
+			</svg>
+			<h1>江湖挂机录</h1>
+			<p id="subtitle">宋风像素武侠增量 RPG · 支持《宋风江湖》与《终南旧录》</p>
+			<div id="track"><div id="fill"></div></div>
+			<p id="progress" role="status">正在铺开江湖画卷…</p>
+			<div id="notice" role="alert" hidden>
+				<p id="error"></p>
+				<button id="retry" type="button">重新加载</button>
+			</div>
+			<noscript>请启用 JavaScript 后重新加载。</noscript>
+		</main>
+	</div>
+	<!-- Keep the engine splash available to hosts without displaying a second logo. -->
+	<template id="engine-splash">
+		<img src="index.png" class="show-image--true fullsize--true use-filter--true" style="background:#242424" alt="">
+	</template>
+	<script src="index.js"></script>
+	<script>
+	const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":14223116,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+	const GODOT_THREADS_ENABLED = false;
 
-		<div id="status">
-			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
-			<progress id="status-progress"></progress>
-			<div id="status-notice"></div>
-		</div>
-
-		<script src="index.js"></script>
-		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":16017708,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
-const GODOT_THREADS_ENABLED = false;
-const engine = new Engine(GODOT_CONFIG);
-
-(function () {
-	const statusOverlay = document.getElementById('status');
-	const statusProgress = document.getElementById('status-progress');
-	const statusNotice = document.getElementById('status-notice');
-
-	let initializing = true;
-	let statusMode = '';
-
-	function setStatusMode(mode) {
-		if (statusMode === mode || !initializing) {
-			return;
+	window.__jhCopyText = async (text) => {
+		try {
+			await navigator.clipboard.writeText(text);
+		} catch {
+			// The game also provides a selectable field for restricted browsers.
 		}
-		if (mode === 'hidden') {
-			statusOverlay.remove();
-			initializing = false;
-			return;
-		}
-		statusOverlay.style.visibility = 'visible';
-		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
-		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
-		statusMode = mode;
-	}
+	};
 
-	function setStatusNotice(text) {
-		while (statusNotice.lastChild) {
-			statusNotice.removeChild(statusNotice.lastChild);
-		}
-		const lines = text.split('\n');
-		lines.forEach((line) => {
-			statusNotice.appendChild(document.createTextNode(line));
-			statusNotice.appendChild(document.createElement('br'));
+	// Godot keeps its context private. Observe its creation once, then restore the
+	// constructor. Resume that same context in a trusted gesture, never a new one.
+	function watchEngineAudio() {
+		const key = window.AudioContext ? 'AudioContext' : 'webkitAudioContext';
+		const Original = window[key];
+		if (!Original) return;
+		window[key] = new Proxy(Original, {
+			construct(target, args) {
+				window[key] = Original;
+				const context = Reflect.construct(target, args);
+				function resume() {
+					if (context.state === 'suspended') context.resume().catch(() => {});
+					window.removeEventListener('pointerdown', resume);
+					window.removeEventListener('keydown', resume);
+				}
+				window.addEventListener('pointerdown', resume, { passive: true });
+				window.addEventListener('keydown', resume, { passive: true });
+				return context;
+			}
 		});
 	}
 
-	function displayFailureNotice(err) {
-		console.error(err);
-		if (err instanceof Error) {
-			setStatusNotice(err.message);
-		} else if (typeof err === 'string') {
-			setStatusNotice(err);
-		} else {
-			setStatusNotice('An unknown error occurred.');
-		}
-		setStatusMode('notice');
-		initializing = false;
+	const overlay = document.getElementById('status');
+	const progress = document.getElementById('progress');
+	const fill = document.getElementById('fill');
+	document.getElementById('retry').onclick = () => location.reload();
+
+	function fail(message) {
+		document.getElementById('track').hidden = progress.hidden = true;
+		document.getElementById('error').textContent = message;
+		document.getElementById('notice').hidden = false;
 	}
 
-	const missing = Engine.getMissingFeatures({
-		threads: GODOT_THREADS_ENABLED,
+	function onProgress(current, total) {
+		if (total <= 0) return;
+		const fraction = Math.min(1, current / total);
+		fill.style.transform = `scaleX(${fraction})`;
+		const mb = bytes => (bytes / 1000000).toFixed(1);
+		progress.textContent = fraction === 1 ? '正在唤醒引擎与像素光影…' :
+			`正在铺开江湖画卷… ${Math.floor(fraction * 100)}% · ${mb(current)} / ${mb(total)} MB`;
+	}
+
+	async function boot() {
+		if (typeof WebAssembly === 'undefined') return fail('浏览器不支持 WebAssembly，请升级浏览器后重试。');
+		if (typeof Engine === 'undefined') return fail('引擎下载失败，请检查网络后重试。');
+		const missing = Engine.getMissingFeatures({ threads: GODOT_THREADS_ENABLED });
+		if (missing.length) return fail('浏览器缺少必要功能，请启用硬件加速或使用支持 WebGL 2 和 WebAssembly 的浏览器。');
+		watchEngineAudio();
+		const engine = new Engine(GODOT_CONFIG);
+		await engine.startGame({ onProgress });
+		onProgress(1, 1);
+		// Give the canvas a paint before revealing it, including on cached loads.
+		requestAnimationFrame(() => requestAnimationFrame(() => {
+			overlay.classList.add('ready');
+			setTimeout(() => overlay.remove(), 500);
+		}));
+	}
+
+	boot().catch(error => {
+		console.error(error);
+		fail('江湖画卷加载失败，请检查网络和浏览器设置后重试。');
 	});
-
-	if (missing.length !== 0) {
-		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
-			let serviceWorkerRegistrationPromise;
-			try {
-				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
-			} catch (err) {
-				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
-			}
-			// There's a chance that installing the service worker would fix the issue
-			Promise.race([
-				serviceWorkerRegistrationPromise.then((registration) => {
-					if (registration != null) {
-						return Promise.reject(new Error('Service worker already exists.'));
-					}
-					return registration;
-				}).then(() => engine.installServiceWorker()),
-				// For some reason, `getRegistration()` can stall
-				new Promise((resolve) => {
-					setTimeout(() => resolve(), 2000);
-				}),
-			]).then(() => {
-				// Reload if there was no error.
-				window.location.reload();
-			}).catch((err) => {
-				console.error('Error while registering service worker:', err);
-			});
-		} else {
-			// Display the message as usual
-			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
-			displayFailureNotice(missingMsg + missing.join('\n'));
-		}
-	} else {
-		setStatusMode('progress');
-		engine.startGame({
-			'onProgress': function (current, total) {
-				if (current > 0 && total > 0) {
-					statusProgress.value = current;
-					statusProgress.max = total;
-				} else {
-					statusProgress.removeAttribute('value');
-					statusProgress.removeAttribute('max');
-				}
-			},
-		}).then(() => {
-			setStatusMode('hidden');
-		}, displayFailureNotice);
-	}
-}());
-		</script>
-	</body>
+	</script>
+</body>
 </html>
 
